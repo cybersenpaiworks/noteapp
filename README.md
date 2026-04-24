@@ -14,6 +14,7 @@ Aplicativo Android simples de bloco de notas, feito para ser facil de publicar n
 - `app/`: app Android em Kotlin + Jetpack Compose
 - `docs/PLAY_STORE.md`: checklist rapido para publicar
 - `docs/PRIVACY_POLICY.md`: texto-base de politica de privacidade
+- `docs/SETUP_OTHER_MACHINE.md`: setup exato para clonar e gerar o `.aab` em outra maquina
 - `keystore.properties.example`: modelo para configurar a assinatura de release
 
 ## Como gerar o app bundle
